@@ -1,19 +1,5 @@
 # 🚀 God-Tier Prompts: Pushing the Limits of Gemini 3 Pro
 
-Showcasing Ultra-Realistic Imaging, One-Shot Apps, and Advanced AI Workflows
-
-This repository curates a collection of highly effective, complex, and viral prompts specifically designed to test and demonstrate the full multimodal and code generation power of top-tier large language models, such as **Gemini 3 Pro** (often referred to by the community as "Nano Banana Style" for its photorealistic output capabilities).
-
-These prompts are optimized to produce impressive, functional, and visually stunning results—from hyper-realistic 8K portraits to complete, interactive 3D simulators and robust automation pipelines.
-
-## ✨ The Categories
-
-| Category                  | Output Focus                                      | Key Technology                                      |
-|---------------------------|---------------------------------------------------|-----------------------------------------------------|
-| 📸 Ultra-Realistic Imaging | Cinematic 8K Photorealism, Identity Preservation, Complex Scenes | imagen-4.0-generate-001 or gemini-2.5-flash-image-preview |
-| 🕹️ Interactive Apps & Games | Full-stack, single-file applications, 3D physics, real-time tracking | HTML/JS (Three.js, Mediapipe, Physics Libraries), React/Angular |
-| ⚙️ Advanced Automation     | Production-ready, multi-step agentic execution and complex decision trees | n8n Workflows, JSON Export, Step-by-step logic      |
-| 💡 Other Creative Builds   | Academic, scientific, and portfolio-ready artifacts | LaTeX, Django, Data Visualization                   |
 
 ## 🛠️ How to Use These Prompts
 
@@ -22,82 +8,130 @@ These prompts are optimized to produce impressive, functional, and visually stun
 3. **Use in a Powerful LLM**: Paste the prompt into an advanced model like Gemini 3 Pro (via the Gemini App, AI Studio, or an integrated coding tool like YouWare/Replit).
 4. **Add Reference Images (Crucial)**: For prompts tagged with *(Requires Reference Photo)*, ensure you upload the specific image you want the model to base the facial structure or scene context on.
 
-## 📸 Ultra-Realistic Portrait & Scene Prompts (Nano Banana Style)
+ONE-SHOT HTML/JS PROMPTS (Copy-Paste Ready)
 
-These prompts leverage detailed camera settings, lighting instructions, and highly specific style guides to achieve industry-leading photorealism while maintaining character consistency across variations.
+Full macOS Sonoma Simulator
 
-### 1. Hyper-Realistic Cinematic Portrait (Identity/Style Focus)
-```
-A highly realistic portrait of a man based on the original model (facial structure, hairstyle and body must be 100% identical to the reference image - no alterations allowed) with emphasis on fine, subtle skin details. Creates an ultra-realistic 8K photo. The photo should be in a professional, cinematic style with a gray-ish tone. Story: A young man has a two-block haircut, parted slightly down the middle (70:30 ratio). He wears an oversized, washed black denim jacket over a plain white crew-neck t-shirt, paired with faded blue cargo jeans. His accessories consist of simple silver rings on his middle and ring fingers, and a chain necklace with a cross pendant. He is holding a black glass in one hand. He sat on a wooden bench outdoors in front of a coffee shop with a blurred sign that said "BLACK COFFEE." He poses casually, but still in a high-fashion way, and he looks directly into the camera with a calm and neutral expression. Natural cosmetics, natural lip color, use soft, natural evening light, avoid intense shadow. Camera settings: f/1.8, ISO 200, 85mm lens.
-```
+"Create a complete, beautiful, fully functional macOS Sonoma desktop environment as a single HTML file with embedded CSS and JS. Include Dock with bouncing icons, functional Finder, Safari, Terminal, VS Code, Calendar, Notes, Messages, Music player with album art, working menu bar with Wi-Fi, battery, date/time, Spotlight search, Mission Control, draggable/resizable windows, dark mode toggle, and realistic glassmorphism effects. Everything must work."
 
-### 2. Underwater Jellyfish Lake Scene *(Requires Reference Photo)*
-```
-A man attached in the uploaded reference image (Keep the face of the person 100% accurate from the reference image) tourist wearing a black snorkeling vest, swim shorts, and fins, floating calmly on the surface of Jellyfish Lake as golden jellyfish drift around him, sunlight shimmering underwater. Wide angle, ultra-realistic, cinematic lighting, 8k resolution, full-body shot.
-```
+Full Windows 11 Web OS
+"Build a perfect Windows 11 clone as a single HTML file: Start menu, taskbar with widgets, centered icons, searchable apps, File Explorer with actual folder navigation, Settings app, Microsoft Edge with tabs, working clock & notifications, acrylic blur, snap layouts, and Copilot sidebar."
 
-### 3. Cozy Indoor/Doraemon Theme (Identity Preservation)
-```
-A cute woman with rosy cheeks, sitting by a window on a snowy day, wearing a cream knit sweater and thigh-high socks. She is warmly hugging a large Doraemon plush toy with a red scarf around its neck. A hot chocolate mug sits beside her. The lighting is warm, soft, and cozy, creating an extremely heartwarming and photorealistic atmosphere in 8k resolution. Do not change the woman's face.
-```
+Linux Ubuntu 24.04 Desktop
+"Generate a fully functional Ubuntu 24.04 GNOME desktop in one HTML file: Activities overview, app grid, top bar with date/time/activities, file manager, terminal that accepts real commands (ls, cd, cat), Firefox, Settings, extensions support, and beautiful Fluent design."
 
-### 4. Moody Winter Cafe Portrait (High-Detail Texture)
-```
-Cinematic winter portrait of a young man sitting inside a warm, cozy café on a snowy day, captured in a natural, candid pose near a foggy window with soft daylight filtering in. He has preserved facial features, wearing an oversized dark brown/beige patchwork knit sweater with distressed textures, thick stitching, frayed holes, and long hanging cords. He pairs this with black relaxed-fit cargo pants. His black over-ear gloomyboy headphones with a visible wire rest around his neck, and he wears a ring. Environment: warm glowing lights, steam rising from a mug, blurred people in background with soft bokeh. Hyper-realistic, serene and warm mood, moody winter tones, soft daylight, slight angle medium shot, 8k ultra-sharp.
-```
+iPhone 19 Pro Max Homescreen + Lock Screen
+"Create a pixel-perfect iPhone 19 Pro Max simulator in one HTML file: Dynamic Island that expands, working lock screen with depth effect wallpaper, Face ID animation, home screen with jiggle mode, Control Center swipe down, Notification Center, App Library, and 60 FPS animations."
 
-### 5. Survival Action Shot *(Requires Reference Photo)*
-```
-A close-up, ultra-realistic shot of a man attached in the uploaded reference image (Keep the face 100% accurate) leaning forward on the dog sled handle. His face fills most of the frame — windburned skin, frost in his beard, fear in his eyes. Goggles tilted, snowflakes melting on cheeks. Three lead huskies partly in frame, breath as mist, fur coated in snow. Massive polar bear mid-jump attacking from behind with motion blur (man/dog sharp). Snowstorm rage, natural wind streaks, immersive GoPro angle, full-frame, panic/survival mood.
-```
+Retro GameBoy Advance Emulator Hub
+"Build a fully working GameBoy Advance startup screen that boots into a retro hub with 6 playable Pokémon-style mini games inside one HTML file using only canvas and no external assets."
 
-### 6. Regal Egyptian Queen *(Requires Reference Photo)*
-```
-Photorealistic studio portrait of a majestic Egyptian woman attached in the uploaded reference image with the same facial features, sitting regally on a massive carved sandstone throne. Long dark hair, ornate Uraeus headpiece and Usekh collar, golden metallic corset and flowing white sheer skirt. Pensive expression, dramatic sunlight through temple ruins and sheer curtain overlooking desert and Nile. Detailed hieroglyphics, crossed bare legs, holding golden scepter. Professional sharp focus cinematic lighting 8k masterpiece.
-```
+3D Rubik’s Cube Solver + Teacher
+"Make a hyper-realistic 3D Rubik’s Cube in single HTML file using Three.js. Fully scrambleable/solvable with keyboard, includes AI that shows optimal next move with explanation, and animated auto-solver."
 
-### 7. Majestic Paris Rooftop View *(Requires Reference Photo)*
-```
-A hyper-realistic cinematic image of the man attached in the uploaded reference image (Keep face 100% accurate). Standing at the top of a famous tower in Paris, entire skyline visible: Eiffel Tower distant, classic rooftops, winding streets. White tee-shirt, black watch. Golden daylight, soft atmospheric haze. Wide slight-low angle making person look majestic and free. Liberating, cinematic, awe-inspiring mood. 16:9 aspect ratio, ultra-realistic detail.
-```
+Infinite Fractal Zoom Explorer
+"Create a Mandelbulb 3D infinite zoom website: ultra-smooth mouse wheel zoom, bookmarkable color palettes, 4K screenshot capture, minimal glassmorphism UI — all in one HTML file."
 
-## 🕹️ Interactive Apps & Games (One-File Builds)
 
-These prompts result in fully functional, single-file web applications using HTML/JS/CSS (often with Three.js or other complex libraries) or single-file React/Angular components.
+Voxel Minecraft-Style World Editor
+"Single HTML file: Full voxel engine like Minecraft. First-person controls, place/remove blocks (10+ types), infinite procedural terrain, day/night cycle, flying mode."
 
-8. **Hyper-Realistic 3D Rubik's Cube Solver**  
-9. **Voxel City Destruction Physics Game**  
-10. **Jarvis-Style HUD Interface with Face Tracking**  
-11. **Single-File React Stock Dashboard (Data Visualization)**  
-12. **Real-Time Collaborative Markdown Editor (Angular/Firestore)**  
-13. **3D Asteroid Field Explorer Game (HTML/Three.js)**  
+Midnight Gospel Cyberpunk Endless Runner
+"Complete 2D endless runner: cyberpunk city, procedural buildings, neon aesthetics, obstacles, power-ups, high score, mobile touch controls — one HTML file."
 
-### Community Showcase Examples
-- Autumn Voxel Forest Explorer
-- Realistic Interactive Water Simulator with Lemons
-- Vincent Van Gogh Virtual Gallery Walker
-- Jelly Platformer Game
-- Blob Clock Shader Experiment
-- Polaroid Camera App with custom filters/themes
-- Music Player Desktop UI Clone
-- 3D Shader Tool for collecting snippets
 
-## ⚙️ Advanced Automation / Agent Prompts
+Simulation Theory Glitch Website
+"Code a website that slowly reveals we’re in a simulation: textures loading, wireframes appearing, matrix rain, objects flickering between rendered and code view, final message from the devs — single file."
 
-15. **Mega-Prompt for Production n8n Workflow Generation**  
-    (Use the full “God of Prompt” n8n workflow generator mega-prompt with Socratic questioning, error handling, JSON export, deployment guide, etc.)
+Realistic Water + Floating Lemons Physics
+"WebGL water shader with real-time caustics, floating lemons you can drag, realistic buoyancy and ripples — one HTML file."
 
-## 💡 Other Cool Creative Builds
 
-16. Full Django Backend in One Shot  
-17. Nuclear Reactor Visualization  
-18. AI Constellation Visualizer  
-19. Board Game from Image/PDF  
-20. 3Blue1Brown-Style Video Explainer  
-21. Designer Portfolio Landing Page  
-22. Academic Documents (Advanced LaTeX)  
-23. Data Schema and Parsing Utility (Python)  
-24. Professional LaTeX Thesis Chapter Outline  
+Jello Physics Shader Toy
+
+"Fully interactive deformable jello cube with mouse/touch squishing, refraction, chromatic aberration, and rainbow colors — single HTML file."
+
+Laser Eyes with Face Tracking
+"Use Mediapipe FaceMesh + Three.js to make real-time glowing laser beams shoot from my eyes following gaze direction — one HTML file, webcam required."
+
+3D Asteroid Field Dogfighter
+"Space shooter: control a ship with WASD + mouse, infinite procedural asteroids, explosions, score, HUD — Three.js in one file."
+
+
+Autumn Voxel Forest Walker
+"Beautiful procedurally generated autumn forest made of voxels, first-person walking, falling leaves, god rays — single HTML."
+
+
+Van Gogh Starry Night Interactive Gallery
+"Walkable 3D version of Van Gogh’s Starry Night using Three.js. You can fly around the village at night."
+
+
+Polaroid Camera Simulator
+"Working vintage Polaroid camera: live webcam feed, click to take photo, shaking animation, photo develops slowly with custom filters."
+
+
+Blob Clock Shader
+"A clock made entirely of metablob shaders that morph to show current time — hypnotic and beautiful."
+J
+
+elly Platformer Game
+"Full 2D platformer where YOU are a jiggly jelly blob. Physics-based movement, 10 levels, collect stars."
+
+
+Music Visualizer Desktop Clone
+"Exact clone of Windows Media Player or iTunes visualizer from 2005 — reacts to microphone input."
+
+21–55. More proven one-shot HTML winners (full prompts used by the community):
+21. Full LEGO Builder 3D Editor
+22. Realistic Cloth Physics Simulator
+23. 3D Shader Editor (like ShaderToy but with save/load snippets)
+24. Playable Doom-style Raycaster
+25. Working Flappy Bird with AI that plays itself
+26. 3D Solar System Explorer with accurate orbits
+27. Interactive Neuron / Brain Visualizer
+28. Realistic Snow Globe with Physics
+29. Working Analog Synthesizer (playable keyboard)
+30. 3D Particle Life (Conway’s Game of Life in 3D particles)
+31. Infinite Lava Lamp
+32. Working Calculator that looks like iPhone Calculator
+33. 3D Room Designer (drag furniture)
+34. Realistic Fire Shader with logs you can poke
+35. Working Chess Game with AI opponent
+ONE-SHOT iOS SWIFTUI APP PROMPTS (Gemini 3 Pro Exclusive)
+36–55. Full iOS Apps in One Prompt (Gemini 3 Pro only — outputs 100% compilable SwiftUI code)
+
+Full TikTok Clone
+"Generate a complete, production-ready TikTok clone in SwiftUI for iOS 18: infinite vertical video scroll with AVPlayer, like/comment/share, For You + Following tabs, video recording with camera filters, upload to Firebase, beautiful animations."
+
+Instagram Reels + Stories
+"Full Instagram clone focused on Reels and Stories in SwiftUI: swipeable stories with progress bar, reels feed, posting, filters, music overlay."
+
+
+Notion-Style Notes App
+"Complete Notion clone in SwiftUI: nested pages, databases as tables/kanban/gallery, toggle blocks, real-time sync with Firebase."
+
+
+Duolingo Clone
+"Full Duolingo language learning app in SwiftUI: lessons, streaks, hearts system, speaking/listening exercises, gamification."
+
+
+Calm/Meditation App
+"Beautiful meditation app like Calm: breathing animations, daily streaks, sleep stories with background audio, timer with nature sounds."
+
+
+Full Banking App UI
+"Complete modern banking app in SwiftUI: dashboard, transactions list, transfer money flow, cards carousel, Face ID login."
+
+Spotify Clone
+"Full Spotify UI in SwiftUI: library, search, player with scrubber, playlists, album art parallax."
+
+Apple Fitness+ Clone
+"Fitness app with ring animations, workout types, video player, Apple HealthKit integration."
+
+Weather App with 3D Globe
+"Stunning weather app: interactive 3D globe using SceneKit, tap any city, 7-day forecast, dynamic backgrounds."
+
+45–55: Threads clone, Figma-like vector editor, Vision Pro spatial gallery, AR measuring tape, full Reddit client, full Uber rider app, full Airbnb, full Robinhood trading, full BeReal, full Clubhouse audio rooms, full FaceTime grid. 
 
 ## 📈 Conclusion
 
